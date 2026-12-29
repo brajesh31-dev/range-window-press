@@ -1,0 +1,3 @@
+# Security and privacy
+
+Report vulnerabilities privately through repository reporting when available; avoid public credentials, personal data or exploit details. This static example uses only fixed synthetic integer bins and bounded native endpoint inputs. Local FormData is read solely for display and form submission is prevented. No account, persistence, third-party scripts, analytics or real records. Same-origin content security policy restricts scripts, styles and images, prevents object embedding and form submission. Workflow actions are pinned and browser tests check no outside requests. Preserve input validation and local-only operation.
