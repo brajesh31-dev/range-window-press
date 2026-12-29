@@ -68,3 +68,11 @@ The independent oracle expands each synthetic count into individual token indice
 ## Scope and references
 
 Official W3C WAI related-range guidance informs the endpoint principle; this independently written example uses two separately labelled native HTML ranges rather than custom overlaid thumbs. The public Framer Farveil listing informs only broad print-index hierarchy. Original data, code, copy and artwork were independently authored. No real measurement, assistive-technology certification, professional calibration, licensed template or package publication is asserted.
+
+## Verified deployment checkpoint — 29 December 2026
+
+- [Live Window Bench](https://brajesh31-dev.github.io/range-window-press/lab.html), published from the exact source checkpoint [427104f](https://github.com/brajesh31-dev/range-window-press/commit/427104f374975939675fde467f0d1c7c8f9b51f8).
+- [Pages workflow](https://github.com/brajesh31-dev/range-window-press/actions/runs/52595192942) passed; the initial exact runtime [verification run](https://github.com/brajesh31-dev/range-window-press/actions/runs/52594820110) logged all six Node tests and eight Chromium width/motion journeys.
+- [CodeQL coverage correction](https://github.com/brajesh31-dev/range-window-press/actions/runs/52595192673) extracted both runtime modules and both test scripts, including the two compact files omitted by the initial extractor; both language jobs uploaded results successfully. The workflow summary counts the two JavaScript application files and two Actions files; individual extraction lines also verify the two test files. No alert suppression or test weakening was used.
+- Independent checks on the published model repeated all 408 intervals and 16,320 endpoint attempts against a separate prefix-sum and nearest-feasible-value oracle. Live browser verified Ridge 3–9 (41/55, SVG x114 width210); lower End yielded 9–9 (3/55, x294 width30); upper End yielded 9–15 (14/55, x294 width210); Undo restored the singleton. Steps 2–3 selected 0/32 (x84 width60), with the native local form echo matching. Reset restored the opening state.
+- At inspection, `main` was the only branch, no open PRs or issues, and CodeQL, Dependabot, malware and secret-scanning lists showed zero open alerts. This is a point-in-time observation, not security certification. No registry or package publication is asserted.
