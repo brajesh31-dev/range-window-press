@@ -1,0 +1,3 @@
+# Contribution
+
+Provide the fixed specimen name, lower and upper bin, expected selected count and actual receipt. State whether a bound change, preset, specimen change, undo or reset produced the discrepancy. Add a focused independent model/browser regression. Run Node tests and the actual hosted-style Chromium contract where available. Preserve native range properties, dependent limits, inclusive semantics, equivalent text, existing local-only form values and original art. Do not add real measurements, copied assets or external data collection. Record actual evidence and report security issues privately.
