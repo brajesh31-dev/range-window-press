@@ -1,0 +1,15 @@
+name: Range model discrepancy
+description: Report a synthetic interval calculation discrepancy
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Fixed specimen, endpoints, expected count
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual receipt and endpoint limits
+    validations:
+      required: true
