@@ -1,0 +1,3 @@
+# Design
+
+The fictional press uses warm index paper, graphite serif title typography and muted ink-blue selection marks. The original plate is a geometric print of the Ridge distribution with an inclusive window, not a copied photograph or physical specimen. The archive renders each of three invented charts in independent vector form. The bench uses actual current SVG bars and a shared-domain selected window, complemented by six numerical receipts and a textual bin list. The two native rails are separately labelled and their limits are explained. On a narrow screen the settings and proof stack without changing the model. Reduced motion disables the modest button styling transitions.
